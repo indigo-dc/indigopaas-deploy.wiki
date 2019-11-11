@@ -1,3 +1,3 @@
-[Deployment scenario](https://github.com/indigo-dc/indigopaas-deploy/wiki/1.-Deployment-scenario)
+[Deployment scenario](https://github.com/indigo-dc/indigopaas-deploy/wiki/Deployment-scenario)
 
-[Configure the control machine](https://github.com/indigo-dc/indigopaas-deploy/wiki/2.-Configure-the-control-machine)
+[Configure the control machine](https://github.com/indigo-dc/indigopaas-deploy/wiki/Configure-the-control-machine)
